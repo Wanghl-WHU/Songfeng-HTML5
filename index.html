@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>松风</title>
+<style>
+*{box-sizing:border-box}body{background:#162729;color:#f9edd2;margin:auto;max-width:996px;padding:18px;font:15px/1.5 system-ui,sans-serif}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}h1{margin:4px 0 14px;letter-spacing:.1em}small,footer,p{color:#9cbdb7}canvas{image-rendering:pixelated;display:block}#stage{width:100%;touch-action:none;box-shadow:0 0 0 1px #577574}
+button,input,select,a{border:1px solid #476766;font:inherit;color:inherit;background:#193035;padding:.45em .85em;border-radius:5px;cursor:pointer;text-decoration:none;max-width:100%}
+button:hover,a:hover,button[aria-pressed=true]{background:#315754;border-color:#e6b869}button:focus-visible,a:focus-visible{outline:2px solid gold}nav{margin:16px 0}#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(134px,1fr));gap:8px}
+#items a{text-align:center;padding:5px;overflow-wrap:anywhere}#items canvas{width:112px;max-width:100%;margin:auto}small{display:block;font-size:12px}b{color:#d3c19d}footer{margin-top:26px;border-top:1px solid #395054;padding-top:14px}button{touch-action:manipulation}
+</style>
+<header><h1>松风 <b>SONGFENG</b></h1><div><button id="play" aria-pressed="true">试炼 · Play</button> <button id="browse">图鉴 · 438</button></div></header>
+<main id="arena">
+<canvas width="960" height="540" id="stage" aria-label="松风"></canvas>
+<nav><button id="prev">◀</button><img id="facePic" width="84" height="84" style="border-radius:50%;image-rendering:auto" alt=""><b id="who">加载中 · Loading</b><button id="next">▶</button><button id="fight">挑战 · Fight</button><button id="attack">普攻 · J</button><button id="magic">法术 · K</button><button id="reset">重置 · R</button></nav>
+<p id="status" aria-live="polite"></p>
+<p>WASD / ↑↓←→ 移动 · Q / E 换人 · 1–4 施法 · 点击场地移动并进入试炼，躲开红圈，击败五位首领。<br>Move with WASD, arrows or a tap. Q/E switches heroes. Cast with 1–4 or cycle spells with K. Dodge the red marks and defeat five bosses.</p>
+</main>
+<section hidden id="gallery"><nav><input id="query" type="search" placeholder="名称 / ID / category"><select id="category"><option value="">全部 · All</option></select><span id="count"></span></nav>
+<p>点击下载原始 PNG 图或整张动作表 · Select a sprite to download its PNG or full sheet.</p><div id="items"></div></section>
+<footer>SONGFENG · HTML5 &nbsp; / &nbsp; MIT <span>438 assets · 473 PNGs</span></footer>
+<script src="assets.js"></script><script src="cloud.js"></script><script src="demo.js"></script></html>
